@@ -54,4 +54,16 @@
 
 (setq confirm-kill-emacs #'yes-or-no-p)
 
+;; auto refresh buffers
+
+(global-auto-revert-mode 1)
+
+(setq auto-revert-use-notify t)
+
+(setq dired-auto-revert-buffer t)
+
+(setq global-auto-revert-non-file-buffers t)
+
+(setq auto-revert-interval 1)
+
 (set-face-attribute 'default nil :family "RobotoMono Nerd Font Mono" :height 150)
