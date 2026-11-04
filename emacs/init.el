@@ -48,6 +48,8 @@
 
 (setq browse-url-generic-program "explorer.exe")
 
+(setq delete-by-moving-to-trash t)
+
 (setq browse-url-browser-function 'browse-url-generic)
 
 (setq confirm-kill-emacs #'yes-or-no-p)
