@@ -1,3 +1,4 @@
+;; -*- lexical-binding: t; -*-
 (setq gc-cons-threshold 100000000)
 
 ;; Improve performance with language servers.
