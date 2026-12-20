@@ -1,0 +1,24 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    "title",
+    "os",
+    "kernel",
+    "shell",
+    "wm",
+    "colors"
+  ],
+  "logo": {
+    "type":"file",
+    "source":"~/.config/fastfetch/bunny.txt",
+    "color":{
+      "1":"default",
+      "2":"red"
+    },
+    "padding":{
+    "top":1,
+    "left":2,
+    "right":3
+    }
+  }
+}

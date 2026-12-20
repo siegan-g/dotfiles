@@ -1,0 +1,26 @@
+image=/home/jinji/Downloads/wallpaper.png
+indicator
+font=FiraCode Nerd Font Propo
+clock
+effect-blur=7x5
+screenshots
+# Indicator colors (rrggbb or rrggbbaa, no leading #)
+color=131313
+inside-color=1f1f1fcc
+inside-clear-color=474747cc
+inside-ver-color=d4d4d4cc
+inside-wrong-color=93000acc
+
+ring-color=353535
+ring-clear-color=c6c6c6
+ring-ver-color=ffffff
+ring-wrong-color=ffb4ab
+
+key-hl-color=ffffff
+bs-hl-color=ffb4ab
+separator-color=00000000
+
+text-color=e2e2e2
+text-clear-color=e2e2e2
+text-ver-color=000000
+text-wrong-color=ffdad6

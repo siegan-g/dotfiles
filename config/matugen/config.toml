@@ -1,0 +1,72 @@
+[config]
+[templates.mango]
+input_path = '~/.config/matugen/templates/mango.conf'
+output_path = '~/.config/mango/colors.conf'
+
+[templates.waybar]
+input_path = '~/.config/matugen/templates/colors.css'
+output_path = '~/.config/waybar/colors.css'
+post_hook = 'pkill -SIGUSR2 waybar'
+
+[templates.foot]
+input_path  = '~/.config/matugen/templates/foot-colors.ini'
+output_path = '~/.config/matugen/generated/foot-colors.ini'
+post_hook   = '''
+  ln -nfs "$HOME/.config/matugen/generated/foot-colors.ini" "$HOME/.config/foot/foot-colors.ini"
+  touch "$HOME/.config/foot/foot.ini" || :
+  if [ "{{mode}}" = "dark" ]; then
+    pkill -SIGUSR1 foot || :
+  else
+    pkill -SIGUSR2 foot || :
+  fi
+'''
+
+[templates.mako]
+input_path = '~/.config/matugen/templates/mako'
+output_path = '~/.config/mako/mako-colors'
+post_hook = 'makoctl reload'
+
+[templates.swaylock]
+input_path = '~/.config/matugen/templates/swaylock.conf'
+output_path = '~/.config/swaylock/colors'
+post_hook = 'cat ~/.config/swaylock/base ~/.config/swaylock/colors > ~/.config/swaylock/config'
+
+
+[templates.doom]
+input_path = '~/.config/matugen/templates/colors.css'
+output_path = '~/.doom.d/colors.css'
+post_hook = "emacsclient -e '(doom/reload-theme)'"
+
+[templates.bemenu]
+input_path = '~/.config/matugen/templates/bemenu.conf'
+output_path = '~/.config/bemenu/colors.conf'
+
+[templates.discord]
+input_path = '~/.config/matugen/templates/system24.css'
+output_path = '~/.config/BetterDiscord/themes/system24.theme.css'
+
+# Spicetify doesn't really support live reloading
+# unless you set up a window focus and automate ctrl +shift +r which is quite hacky
+#https://github.com/spicetify/cli/issues/1091
+#[templates.spicetify]
+#input_path = '~/.config/matugen/templates/spicetify.ini'
+#output_path = '~/.config/spicetify/Themes/text/color.ini'
+#post_hook = 'pgrep -x spicetify > /dev/null || spicetify apply -n'
+
+
+[config.custom_colors]
+dark_red = { color = "#de6e7c", blend = false }
+dark_orange = { color = "#d68c67", blend = false }
+dark_yellow = { color = "#b77e64", blend = false }
+dark_green = { color = "#819b69", blend = false }
+dark_cyan = { color = "#66a5ad", blend = false }
+dark_blue = { color = "#6099c0", blend = false }
+dark_magenta = { color = "#b279a7", blend = false }
+
+light_red = { color = "#a8334c", blend = false }
+light_orange = { color = "#803d1c", blend = false }
+light_yellow = { color = "#944927", blend = false }
+light_green = { color = "#4f6c31", blend = false }
+light_cyan = { color = "#3b8992", blend = false }
+light_blue = { color = "#286486", blend = false } )
+light_magenta = { color = "#88507d", blend = false }

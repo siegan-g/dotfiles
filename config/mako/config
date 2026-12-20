@@ -1,0 +1,3 @@
+include=~/.config/mako/mako-colors
+
+default-timeout=4000
