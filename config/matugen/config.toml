@@ -34,7 +34,7 @@ post_hook = 'cat ~/.config/swaylock/base ~/.config/swaylock/colors > ~/.config/s
 
 [templates.doom]
 input_path = '~/.config/matugen/templates/colors.css'
-output_path = '~/.doom.d/colors.css'
+output_path = '~/.config/doom/colors.css'
 post_hook = "emacsclient -e '(doom/reload-theme)'"
 
 [templates.bemenu]
@@ -68,5 +68,5 @@ light_orange = { color = "#803d1c", blend = false }
 light_yellow = { color = "#944927", blend = false }
 light_green = { color = "#4f6c31", blend = false }
 light_cyan = { color = "#3b8992", blend = false }
-light_blue = { color = "#286486", blend = false } )
+light_blue = { color = "#286486", blend = false }
 light_magenta = { color = "#88507d", blend = false }
