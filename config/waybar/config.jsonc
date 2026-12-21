@@ -1,6 +1,7 @@
-{
+
   "reload_style_on_change": true,
   "exclusive": true,
+  "layer": "top",
   "position": "top",
   "spacing": 0,
   "height": 6,
@@ -10,12 +11,10 @@
   "maring-left": 0,
   "modules-left": [
     "mango/layout",
-    "mango/workspaces",
     "mango/window"
   ],
-  "modules-center": [
-    "clock",
-    "custom/weather"
+  "modules-center":[
+  "clock"
   ],
   "modules-right": [
     "group/right2",
@@ -25,25 +24,21 @@
   "group/right2": {
     "orientation": "inherit",
     "modules": [
-      "mpris"
+    "mpris"
     ]
   },
   "group/right1": {
     "orientation": "inherit",
     "modules": [
-      "tray"
+    "tray",
     ]
   },
   "group/right": {
     "orientation": "inherit",
     "modules": [
-      "bluetooth",
-      "temperature",
-      "network",
-      "pulseaudio#output",
-      "pulseaudio#input",
-      "memory",
-      "cpu"
+    "network",
+    "pulseaudio#output",
+    "pulseaudio#input"
     ]
   },
   "mango/layout": {
@@ -52,15 +47,15 @@
     //"format-S": "Scroll",
     //"format-G": "Grid",
     //"format-M": "Monocle",
-    //"format-RT": "R Tile"
-    //"format-K": "Deck"
-    //"format-CT": "C Tile"
-    //"format-VS": "V Scroll"
-    //"format-VT": "V Tile"
-    //"format-VG": "V Grid"
-    //"format-VK": "V Deck"
-    //"format-DW": "Dwindle"
-    //"format-F": "Fair"
+    //"format-RT": "R Tile",
+    //"format-K": "Deck",
+    //"format-CT": "C Tile",
+    //"format-VS": "V Scroll",
+    //"format-VT": "V Tile",
+    //"format-VG": "V Grid",
+    //"format-VK": "V Deck",
+    //"format-DW": "Dwindle",
+    //"format-F": "Fair",
     //"format-VF": "V Fair"
     },
   "mango/window": {
@@ -96,7 +91,7 @@
     "format": " {usage}%"
   },
   "clock": {
-    "format": " {:%H:%M %Y/%m/%d}",
+    "format": " {:%H:%M %Y-%m-%d}",
     "format-alt": "{:L%d %B W%V %Y}",
     "tooltip-format": "<span>{calendar}</span>",
     "calendar": {
@@ -146,7 +141,7 @@
     "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle"
   },
   "tray": {
-    "icon-size": 11,
+    "icon-size": 16,
     "spacing": 5
   },
   "mpris": {
@@ -178,5 +173,11 @@
       ""
     ],
     "tooltip": true
+  },
+  "network":{
+  "format": "{ifname}",
+  "format-wifi": "{icon} {signalStrength}%",
+  "format-ethernet": "󰌗",
+  "tooltip-format":"{ifname}"
   }
 }

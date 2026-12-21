@@ -1,8 +1,8 @@
+
 @import "colors.css";
 
 @define-color bg @background;
 @define-color fg @on_surface;
-@define-color ia1 @shadow;
 
 * {
 
@@ -17,7 +17,7 @@
 /* --- Waybar ---*/
 window#waybar {
   background-color: @bg;
-  border-bottom: 2px solid @fg;
+  border-bottom: 1px solid @fg;
   color: @fg;
 }
 
@@ -34,49 +34,43 @@ window#waybar.empty #window {
 
 .modules-center {
   background: @bg;
-  box-shadow: 1px 1px 3px 0px @ia1;
-  margin: 4px 0px 8px 0px;
+  margin: 4px 0px 2px 0px;
   border-radius: 2px;
   padding: 0px;
  }
 
 #right {
   background: @bg;
-  box-shadow: 1px 1px 3px 0px @ia1;
   border-radius: 2px;
-  margin: 4px 4px 8px 0px;
+  margin: 4px 4px 2px 0px;
   padding: 0px;
 }
 
 #right1 {
   background: @bg;
-  box-shadow: 1px 1px 3px 0px @ia1;
   border-radius: 2px;
-  margin: 4px 4px 8px 0px;
+  margin: 4px 4px 2px 0px;
   padding: 0px;
 }
 
 #right2 {
   margin-right: 5px;
   background: @bg;
-  box-shadow: 1px 1px 3px 0px @ia1;
   border-radius: 2px;
-  margin: 4px 4px 8px 4px;
+  margin: 4px 4px 2px 4px;
   padding: 0px;
 }
 
 /* --- Workspaces --- */
 #workspaces {
   background-color: @bg;
-  box-shadow: 1px 1px 3px 0px @ia1;
-  margin: 4px 4px 8px 0px;
+  margin: 4px 4px 2px 0px;
   border-radius: 2px;
 }
 
 #workspaces button {
   all: initial;
   min-width: 0;
-  box-shadow: inset 0 -3px transparent;
   color: @fg;
   background-color: @bg;
   padding: 1px 6px;
@@ -111,19 +105,17 @@ window#waybar.empty #window {
   padding: 0 5px;
   background: @bg;
   border-radius: 2px;
-  box-shadow: 1px 1px 3px 0px @ia1;
-  margin: 4px 4px 8px 0px;
+  margin: 4px 4px 2px 0px;
   color: @fg;
 }
 
 
 #layout{
   padding: 0 5px;
-  background: @bg;
+  background: @fg;
   border-radius: 2px;
-  box-shadow: 1px 1px 3px 0px @ia1;
-  margin: 4px 4px 8px 4px;
-  color: @fg;
+  margin: 4px 4px 4px 4px;
+  color: @bg;
 }
 
 
